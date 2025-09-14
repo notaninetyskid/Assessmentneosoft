@@ -1,0 +1,28 @@
+
+.customContainer {
+    width: 95%;
+    margin: auto;
+}
+
+.saperation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #dfdfdf;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.saperation div {
+    width: 100%;
+    text-align: center;
+    border-right: 1px solid black
+}
+
+.saperation div:last-child {
+  border-right: none;
+}
+
+.active {
+    font-weight: 700;
+}

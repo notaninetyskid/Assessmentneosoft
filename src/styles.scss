@@ -1,0 +1,46 @@
+@import '/node_modules/bootstrap/scss/bootstrap';
+// @import '/bootstrap/scss/bootstrap';
+
+.errorText {
+    color: red;
+    font-size: 12px;
+    display: inline-flex;
+    position: relative;
+    margin-bottom: 0 !important;
+
+}
+
+.errorText::after {
+    content: "*";
+    position: absolute;
+    top: -5px;
+    right: 0;
+    height: 0;
+    width: 0;
+}
+
+
+.cursor {
+    cursor: pointer
+}
+
+.customStyle {
+    max-height: calc(100vh - 250px);
+    overflow: auto;
+}
+
+.searchRel {
+    position: relative;
+    margin: 10px 0;
+}
+.posAbsSearch {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+i {
+    cursor: pointer;
+}
+

@@ -1,0 +1,22 @@
+<nav>
+    <ul>
+        <li routerLinkActive="active" routerLink="/layout/dashboard">
+            <i class="bi bi-card-checklist"></i>
+            <p>
+                Dashboard
+            </p>
+        </li>
+        <li *ngIf="role == 'admin'" routerLinkActive="active" routerLink="/layout/staff-management">
+            <i class="bi bi-people"></i>
+            <p>
+                Staff Management
+            </p>
+        </li>
+        <li routerLinkActive="active" routerLink="/layout/leave-management">
+            <i class="bi bi-table"></i>
+            <p>
+                Leave Management
+            </p>
+        </li>
+    </ul>
+</nav>

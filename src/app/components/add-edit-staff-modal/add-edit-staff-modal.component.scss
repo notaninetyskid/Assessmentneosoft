@@ -1,0 +1,16 @@
+label.form-label.imageholder {
+    border: 1px solid #dedede;
+    padding: 10px;
+    width: 100%;
+    border-radius: 4px;
+    min-height: 69px;
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-thumbnail {
+    max-height: 100px;
+    object-fit:contain;
+}

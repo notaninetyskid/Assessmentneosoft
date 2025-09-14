@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Ananya Sharma",
+    "username": "ananya.sharma",
+    "email": "ananya.sharma@example.com",
+    "phone": "+91-9876543210",
+    "department": "Teaching Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Rohit Verma",
+    "username": "rohit.verma",
+    "email": "rohit.verma@example.com",
+    "phone": "+91-9876543211",
+    "department": "Teaching Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Priya Nair",
+    "username": "priya.nair",
+    "email": "priya.nair@example.com",
+    "phone": "+91-9876543212",
+    "department": "Teaching Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Sneha Iyer",
+    "username": "sneha.iyer",
+    "email": "sneha.iyer@example.com",
+    "phone": "+91-9876543213",
+    "department": "Teaching Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Deepak Kumar",
+    "username": "deepak.kumar",
+    "email": "deepak.kumar@example.com",
+    "phone": "+91-9876543214",
+    "department": "Teaching Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Kavya Reddy",
+    "username": "kavya.reddy",
+    "email": "kavya.reddy@example.com",
+    "phone": "+91-9876543215",
+    "department": "Teaching Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Meera Joshi",
+    "username": "meera.joshi",
+    "email": "meera.joshi@example.com",
+    "phone": "+91-9876543216",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Sunita Patil",
+    "username": "sunita.patil",
+    "email": "sunita.patil@example.com",
+    "phone": "+91-9876543217",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Ramesh Gupta",
+    "username": "ramesh.gupta",
+    "email": "ramesh.gupta@example.com",
+    "phone": "+91-9876543218",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Lakshmi Menon",
+    "username": "lakshmi.menon",
+    "email": "lakshmi.menon@example.com",
+    "phone": "+91-9876543219",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Rekha Das",
+    "username": "rekha.das",
+    "email": "rekha.das@example.com",
+    "phone": "+91-9876543220",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Neha Kapoor",
+    "username": "neha.kapoor",
+    "email": "neha.kapoor@example.com",
+    "phone": "+91-9876543221",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Arun Pillai",
+    "username": "arun.pillai",
+    "email": "arun.pillai@example.com",
+    "phone": "+91-9876543222",
+    "department": "Management Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Pooja Malhotra",
+    "username": "pooja.malhotra",
+    "email": "pooja.malhotra@example.com",
+    "phone": "+91-9876543223",
+    "department": "Management Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Amit Chauhan",
+    "username": "amit.chauhan",
+    "email": "amit.chauhan@example.com",
+    "phone": "+91-9876543224",
+    "department": "Management Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Shreya Bansal",
+    "username": "shreya.bansal",
+    "email": "shreya.bansal@example.com",
+    "phone": "+91-9876543225",
+    "department": "Management Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Divya Chawla",
+    "username": "divya.chawla",
+    "email": "divya.chawla@example.com",
+    "phone": "+91-9876543226",
+    "department": "Management Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Vikram Singh",
+    "username": "vikram.singh",
+    "email": "vikram.singh@example.com",
+    "phone": "+91-9876543227",
+    "department": "Management Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Kiran Sethi",
+    "username": "kiran.sethi",
+    "email": "kiran.sethi@example.com",
+    "phone": "+91-9876543228",
+    "department": "Operation Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Monica Rao",
+    "username": "monica.rao",
+    "email": "monica.rao@example.com",
+    "phone": "+91-9876543229",
+    "department": "Operation Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Arvind Yadav",
+    "username": "arvind.yadav",
+    "email": "arvind.yadav@example.com",
+    "phone": "+91-9876543230",
+    "department": "Operation Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Seema Kaul",
+    "username": "seema.kaul",
+    "email": "seema.kaul@example.com",
+    "phone": "+91-9876543231",
+    "department": "Operation Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Nisha Ahuja",
+    "username": "nisha.ahuja",
+    "email": "nisha.ahuja@example.com",
+    "phone": "+91-9876543232",
+    "department": "Operation Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Farhan Khan",
+    "username": "farhan.khan",
+    "email": "farhan.khan@example.com",
+    "phone": "+91-9876543233",
+    "department": "Operation Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Isha Mehta",
+    "username": "isha.mehta",
+    "email": "isha.mehta@example.com",
+    "phone": "+91-9876543234",
+    "department": "Teaching Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Tanvi Kulkarni",
+    "username": "tanvi.kulkarni",
+    "email": "tanvi.kulkarni@example.com",
+    "phone": "+91-9876543235",
+    "department": "Teaching Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Gayatri Deshmukh",
+    "username": "gayatri.deshmukh",
+    "email": "gayatri.deshmukh@example.com",
+    "phone": "+91-9876543236",
+    "department": "Teaching Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Rajesh Mishra",
+    "username": "rajesh.mishra",
+    "email": "rajesh.mishra@example.com",
+    "phone": "+91-9876543237",
+    "department": "Teaching Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Vidya Krishnan",
+    "username": "vidya.krishnan",
+    "email": "vidya.krishnan@example.com",
+    "phone": "+91-9876543238",
+    "department": "Teaching Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Alka Bhatt",
+    "username": "alka.bhatt",
+    "email": "alka.bhatt@example.com",
+    "phone": "+91-9876543239",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Savitri Yogi",
+    "username": "savitri.yogi",
+    "email": "savitri.yogi@example.com",
+    "phone": "+91-9876543240",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Asha Rawat",
+    "username": "asha.rawat",
+    "email": "asha.rawat@example.com",
+    "phone": "+91-9876543241",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Megha Saxena",
+    "username": "megha.saxena",
+    "email": "megha.saxena@example.com",
+    "phone": "+91-9876543242",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Harish Solanki",
+    "username": "harish.solanki",
+    "email": "harish.solanki@example.com",
+    "phone": "+91-9876543243",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Manisha Kulshreshtha",
+    "username": "manisha.kulshreshtha",
+    "email": "manisha.kulshreshtha@example.com",
+    "phone": "+91-9876543244",
+    "department": "Cleaning Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Bhavna Saxena",
+    "username": "bhavna.saxena",
+    "email": "bhavna.saxena@example.com",
+    "phone": "+91-9876543245",
+    "department": "Operation Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Ritika Dhingra",
+    "username": "ritika.dhingra",
+    "email": "ritika.dhingra@example.com",
+    "phone": "+91-9876543246",
+    "department": "Operation Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Mohan Tripathi",
+    "username": "mohan.tripathi",
+    "email": "mohan.tripathi@example.com",
+    "phone": "+91-9876543247",
+    "department": "Operation Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Tanya Agarwal",
+    "username": "tanya.agarwal",
+    "email": "tanya.agarwal@example.com",
+    "phone": "+91-9876543248",
+    "department": "Operation Staff",
+    "password": "1234"
+  },
+  {
+    "name": "Swati Pandey",
+    "username": "swati.pandey",
+    "email": "swati.pandey@example.com",
+    "phone": "+91-9876543249",
+    "department": "Operation Staff",
+    "password": "1234"
+  }
+]

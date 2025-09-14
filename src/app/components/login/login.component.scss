@@ -1,0 +1,47 @@
+.app-container {
+    position: relative;
+    // background: rgb(224, 255, 253);
+    background: linear-gradient(90deg, rgb(51, 0, 0) 0%, rgb(179, 0, 0) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.loginContainer {
+    width: 380px;
+    background: white;
+    padding: 26px;
+    border-radius: 10px;
+}
+
+h2 {
+    margin-bottom: 20px !important;
+}
+
+form {
+
+
+    div {
+
+        margin-bottom: 20px !important;
+    }
+}
+
+
+label.form-label.imageholder {
+    border: 1px solid #dedede;
+    padding: 10px;
+    width: 100%;
+    border-radius: 4px;
+    min-height: 69px;
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-thumbnail {
+    max-height: 100px;
+    object-fit:contain;
+}

@@ -1,0 +1,17 @@
+<div class="p-4">
+
+    <h3 class="mb-3">Raise Leave Request</h3>
+
+    <form [formGroup]="form">
+    <div class="mb-3">
+        <input type="date" id="fromDate" class="form-control" formControlName="From_Date" placeholder="From Date...">
+    </div>
+    <div class="mb-3">
+        <input type="date" id="toDate" class="form-control" formControlName="To_Date" placeholder="From To...">
+    </div>
+    <div class="mb-3">
+        <textarea id="reason" class="form-control" formControlName="Reason" placeholder="Reason..." rows="3"></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary" (click)="submitRequest()" [disabled]="form.invalid">Submit Request</button>
+</form>
+</div>

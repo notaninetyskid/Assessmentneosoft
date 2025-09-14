@@ -1,0 +1,28 @@
+nav {
+    background: linear-gradient(90deg, rgb(51, 0, 0) 0%, rgb(179, 0, 0) 100%);
+    border-radius: 0 20px 20px 0;
+    margin-top: 10px;
+    padding: 10px;
+    min-height: calc(100vh - 96px);
+}
+
+ul {
+    list-style: none;
+
+    li {
+        color: white;
+        cursor: pointer;
+        text-align: center;
+        font-size: 11px;
+        margin-bottom: 40px;
+
+    }
+
+    li.active {
+        font-weight: 700;
+    }
+}
+
+i {
+    font-size: 25px;
+}

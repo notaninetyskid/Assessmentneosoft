@@ -1,0 +1,61 @@
+<div class="tableStyling">
+    <h2 class="my-3">Staff Management</h2>
+
+    <div class="d-flex justify-content-between align-items-center">
+
+        <div class="d-flex align-items-center">
+            <div class="searchRel w-75">
+                <input type="text" class="form-control pe-5 " placeholder="Search by name" [(ngModel)]="searchedTerm">
+                <i class="bi bi-search posAbsSearch"></i>
+            </div>
+            <div class="ms-2">
+                <select class="form-select" style="min-width: 200px;" [(ngModel)]="currentTab">
+                    <option value="">All</option>
+                    <option value="Teaching Staff">Teaching Staff</option>
+                    <option value="Cleaning Staff">Cleaning Staff</option>
+                    <option value="Operation Staff">Operation Staff</option>
+                    <option value="Management Staff">Management Staff</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button class="btn btn-primary" (click)="addStaff()">Add Staff</button>
+
+    </div>
+
+    <div class="border p-3 rounded customStyle">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">Full Name</th>
+                    <th scope="col">Username</th>
+                    <th scope="col">Email</th>
+                    <th scope="col">Mobile</th>
+                    <th scope="col">Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let data of paginatedEmployees; let i = index ">
+                    <th scope="row">{{ (page - 1) * pageSize + i + 1 }}</th>
+                    <td>{{data.name}}</td>
+                    <td>{{data.username}}</td>
+                    <td>{{data.email}}</td>
+                    <td>{{data.phone}}</td>
+                    <td><i class="bi bi-eye cursor me-3" (click)="info(data)"></i> <i class="bi bi-trash3"
+                            (click)="delete(data)"></i></td>
+
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <div class="d-flex justify-content-end align-items-center mt-3" style="gap: 10px;">
+        <i class="bi bi-chevron-left" (click)="changePage(page - 1)"></i>
+        <span>{{page}} of {{totalPages}}</span>
+        <i class="bi bi-chevron-right" (click)="changePage(page + 1)"></i>
+    </div>
+
+</div>

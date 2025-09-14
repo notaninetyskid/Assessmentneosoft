@@ -1,0 +1,85 @@
+<div class="p-4">
+
+    <h3 class="mb-3">Add Staff</h3>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+
+
+        <div class="col-md-12 mb-3">
+            <label for="image" class="form-label imageholder">
+                <ng-container *ngIf="!form.get('image')?.value">
+
+                    <i class="fas fa-image me-1"></i>Profile Image URL
+                </ng-container>
+
+
+                <img [src]="form.get('image')?.value" *ngIf="form.get('image')?.value" alt="Profile Preview"
+                    class="img-thumbnail" style="max-width: 200px;">
+
+                <input hidden type="file" class="form-control" id="image" formControlName="image"
+                    placeholder="Enter image URL" (change)="onFileChange($event)"
+                    [class.is-invalid]="form.get('image')?.invalid && form.get('image')?.touched">
+            </label>
+
+
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+
+                <input type="text" class="form-control" id="name" formControlName="name" placeholder="Enter full name"
+                    [class.is-invalid]="form.get('name')?.invalid && form.get('name')?.touched">
+
+            </div>
+
+            <div class="col-md-6 mb-3">
+
+                <input type="text" class="form-control" id="username" formControlName="username"
+                    placeholder="Enter username"
+                    [class.is-invalid]="form.get('username')?.invalid && form.get('username')?.touched">
+
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+
+                <input type="email" class="form-control" id="email" formControlName="email"
+                    placeholder="Enter email address"
+                    [class.is-invalid]="form.get('email')?.invalid && form.get('email')?.touched">
+
+            </div>
+
+            <div class="col-md-6 mb-3">
+
+                <input type="tel" class="form-control" id="phone" formControlName="phone"
+                    placeholder="Enter phone number"
+                    [class.is-invalid]="form.get('phone')?.invalid && form.get('phone')?.touched">
+
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+
+                <select class="form-select" id="department" formControlName="department"
+                    [class.is-invalid]="form.get('department')?.invalid && form.get('department')?.touched">
+                    <option value="">Select Department</option>
+                    <option *ngFor="let dept of departments" [value]="dept">{{ dept }}</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </form>
+
+    <button type="button" class="btn btn-secondary" (click)="onCancel()">
+        <i class="fas fa-times me-1"></i>Cancel
+    </button>
+    <button type="button" class="btn btn-primary ms-2" (click)="onSubmit()" [disabled]="form.invalid">
+        <i class="fas fa-save me-1"></i>
+        Add Staff
+    </button>
+
+</div>

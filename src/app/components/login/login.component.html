@@ -1,0 +1,138 @@
+<div class="app-container">
+    <div class="loginContainer">
+        <ng-container *ngIf="isLogin">
+            <h2>Log In</h2>
+
+            <form [formGroup]="loginForm">
+                <div>
+                    <p *ngIf="loginForm.get('userName')?.invalid && loginForm.get('userName')?.touched"
+                        class="errorText required">Required</p>
+                    <input [class.is-invalid]="loginForm.get('userName')?.invalid && loginForm.get('userName')?.touched"
+                        class="form-control" id="username" formControlName="userName" placeholder="User Name"
+                        type="text">
+                </div>
+
+                <div>
+                    <p *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched"
+                        class="errorText required">Required</p>
+                    <input [class.is-invalid]="loginForm.get('password')?.invalid && loginForm.get('password')?.touched"
+                        class="form-control" id="password" formControlName="password" placeholder="Password"
+                        type="password">
+                </div>
+
+                <button (click)="submit(loginForm.value)" [disabled]="loginForm.invalid" class="btn btn-primary">Log
+                    In</button>
+
+            </form>
+            <p class="mt-3 text-center">Don't have an account? <a class="cursor" (click)="toggleForm('register')">Sign
+                    Up</a></p>
+        </ng-container>
+
+        <ng-container *ngIf="!isLogin">
+            <h2>Sign Up</h2>
+
+            <form [formGroup]="signUpForm">
+
+                <div class="row mb-3">
+
+                    <div class="col-md-12 mb-3">
+                        <label for="image" class="form-label imageholder">
+                            <ng-container *ngIf="!signUpForm.get('image')?.value">
+
+                                <i class="fas fa-image me-1"></i>Profile Image URL
+                            </ng-container>
+
+
+                            <img [src]="signUpForm.get('image')?.value" *ngIf="signUpForm.get('image')?.value"
+                                alt="Profile Preview" class="img-thumbnail" style="max-width: 200px;">
+
+                            <input hidden type="file" class="form-control" id="image" formControlName="image"
+                                placeholder="Enter image URL" (change)="onFileChange($event)"
+                                [class.is-invalid]="signUpForm.get('image')?.invalid && signUpForm.get('image')?.touched">
+                        </label>
+
+
+                    </div>
+
+
+                    <div class="col-6">
+
+                        <p *ngIf="signUpForm.get('name')?.invalid && signUpForm.get('name')?.touched"
+                            class="errorText required">Required</p>
+                        <input [class.is-invalid]="signUpForm.get('name')?.invalid && signUpForm.get('name')?.touched"
+                            class="form-control" id="name" formControlName="name" placeholder="Full Name" type="text">
+                    </div>
+
+                    <div class="col-6">
+
+                        <p *ngIf="signUpForm.get('userName')?.invalid && signUpForm.get('userName')?.touched"
+                            class="errorText required">Required</p>
+                        <input
+                            [class.is-invalid]="signUpForm.get('userName')?.invalid && signUpForm.get('userName')?.touched"
+                            class="form-control" id="userName" formControlName="userName" placeholder="Username"
+                            type="text">
+                    </div>
+
+
+                </div>
+
+                <div class="row mb-3">
+
+                    <div class="col-6 ">
+
+                        <p *ngIf="signUpForm.get('email')?.invalid && signUpForm.get('email')?.touched"
+                            class="errorText required">Required</p>
+                        <input class="form-control" id="email" formControlName="email" type="email"
+                            placeholder="Email Address"
+                            [class.is-invalid]="signUpForm.get('email')?.invalid && signUpForm.get('email')?.touched">
+                    </div>
+
+                    <div class="col-6 ">
+                        <p *ngIf="signUpForm.get('phone')?.value == '' && signUpForm.get('phone')?.invalid && signUpForm.get('phone')?.touched"
+                            class="errorText required">Required</p>
+                        <p *ngIf="signUpForm.get('phone')?.value != '' && signUpForm.get('phone')?.invalid && signUpForm.get('phone')?.touched"
+                            class="errorText">Please enter a valid phone number!!</p>
+                        <input class="form-control" id="phone" formControlName="phone" type="text"
+                            placeholder="Mobile Number"
+                            [class.is-invalid]="signUpForm.get('phone')?.invalid && signUpForm.get('phone')?.touched">
+                    </div>
+
+
+                </div>
+
+
+                <div class="row mb-3">
+
+                    <div class="col-6">
+                        <p *ngIf="signUpForm.get('department')?.invalid && signUpForm.get('department')?.touched"
+                            class="errorText required">Required</p>
+
+                        <select class="form-select" id="department" formControlName="department"
+                            [class.is-invalid]="signUpForm.get('department')?.invalid && signUpForm.get('department')?.touched">
+                            <option value="">Select Department</option>
+                            <option *ngFor="let dept of departments" [value]="dept">{{ dept }}</option>
+                        </select>
+
+                    </div>
+
+                    <div class="col-6">
+                        <p *ngIf="signUpForm.get('password')?.invalid && signUpForm.get('password')?.touched"
+                            class="errorText required">Required</p>
+                        <input class="form-control" id="password" formControlName="password" type="password"
+                            placeholder="Password"
+                            [class.is-invalid]="signUpForm.get('password')?.invalid && signUpForm.get('password')?.touched">
+                    </div>
+
+                </div>
+
+
+
+                <button [disabled]="signUpForm.invalid" (click)="submit(signUpForm.value)" class="btn btn-primary">Sign Up</button>
+
+            </form>
+            <p class="mt-3 text-center">Already have an account? <a class="cursor" (click)="toggleForm('login')">Log
+                    In</a></p>
+        </ng-container>
+
+    </div>
+</div>

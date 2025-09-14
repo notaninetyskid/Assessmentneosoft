@@ -1,0 +1,36 @@
+
+<div style="position: relative;">
+    <button type="button" class="btn-close position-absolute end-0 top-0 m-3" aria-label="Close" (click)="activeModal.close()"></button>
+    <h2 class="my-3 p-3">Staff Details</h2>
+    <div class="border p-3 rounded customStyle">
+
+
+        <div>
+            <i class="bi bi-person-circle "  style="font-size: 80px;"></i>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <strong>Full Name:</strong> {{ employee?.name }}
+            </div>
+            <div class="col-md-6">
+                <strong>Username:</strong> {{ employee?.username }}
+            </div>
+        </div>
+        <div class="row mb-3">
+            <div class="col-md-6">
+                <strong>Email:</strong> {{ employee?.email }}
+            </div>
+            <div class="col-md-6">
+                <strong>Mobile:</strong> {{ employee?.phone }}
+            </div>
+        </div>
+        <div class="row mb-3">
+             <div class="col-md-6">
+                <strong>Department:</strong> {{ employee?.department }}
+            </div>
+        </div>
+       
+
+    </div>
+</div>

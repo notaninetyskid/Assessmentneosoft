@@ -1,0 +1,16 @@
+<div>
+    <div class="modal-header">
+        <h4 class="modal-title">Leave Details</h4>
+        <button type="button" class="btn-close" aria-label="Close" (click)="activeModal.close()"></button>
+    </div>
+    
+    <div class="modal-body">
+        <div *ngIf="leave">
+            <p><strong>Start Date:</strong> {{ leave.From_Date | date }}</p>
+            <p><strong>End Date:</strong> {{ leave.To_Date | date }}</p>
+            <p><strong>Status:</strong> {{ leave.status }}</p>
+            <p><strong>Reason:</strong> {{ leave.Reason }}</p>
+        </div>
+    </div>
+    
+</div>
