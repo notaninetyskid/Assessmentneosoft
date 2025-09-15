@@ -5,10 +5,10 @@
 
             <form [formGroup]="loginForm">
                 <div>
-                    <p *ngIf="loginForm.get('userName')?.invalid && loginForm.get('userName')?.touched"
+                    <p *ngIf="loginForm.get('username')?.invalid && loginForm.get('username')?.touched"
                         class="errorText required">Required</p>
-                    <input [class.is-invalid]="loginForm.get('userName')?.invalid && loginForm.get('userName')?.touched"
-                        class="form-control" id="username" formControlName="userName" placeholder="User Name"
+                    <input [class.is-invalid]="loginForm.get('username')?.invalid && loginForm.get('username')?.touched"
+                        class="form-control" id="username" formControlName="username" placeholder="User Name"
                         type="text">
                 </div>
 
@@ -65,11 +65,11 @@
 
                     <div class="col-6">
 
-                        <p *ngIf="signUpForm.get('userName')?.invalid && signUpForm.get('userName')?.touched"
+                        <p *ngIf="signUpForm.get('username')?.invalid && signUpForm.get('username')?.touched"
                             class="errorText required">Required</p>
                         <input
-                            [class.is-invalid]="signUpForm.get('userName')?.invalid && signUpForm.get('userName')?.touched"
-                            class="form-control" id="userName" formControlName="userName" placeholder="Username"
+                            [class.is-invalid]="signUpForm.get('username')?.invalid && signUpForm.get('username')?.touched"
+                            class="form-control" id="username" formControlName="username" placeholder="username"
                             type="text">
                     </div>
 

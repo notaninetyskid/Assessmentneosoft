@@ -1,6 +1,11 @@
 <div class="container customContainer">
 
-    <h2 class="my-3">Dashboard</h2>
+    <h2 class="mt-3">Welcome, {{role == 'admin'? 'Admin': userData.name+','}}
+        <span style="font-size: 12px;" *ngIf="role == 'staff'">from({{userData.department}})</span>
+    </h2>   
+
+
+    <h3 class="mb-3 mt-5">Dashboard</h3>
 
     <div class="saperation">
         <div *ngFor="let card of Cards" class="cursor active">
@@ -8,5 +13,5 @@
             <p>{{card.count}}</p>
         </div>
     </div>
-   
+
 </div>

@@ -40,7 +40,7 @@ export class LoginComponent implements OnInit {
       if (res['login']) {
 
         this.loginForm = this.fb.group({
-          userName: ['', Validators.required],
+          username: ['', Validators.required],
           password: ['', Validators.required],
 
         });
@@ -49,7 +49,7 @@ export class LoginComponent implements OnInit {
         this.isLogin = false
         this.signUpForm = this.fb.group({
           name: ['', Validators.required],
-          userName: ['', Validators.required],
+          username: ['', Validators.required],
           email: ['', [Validators.required, Validators.email]],
           phone: ['', [Validators.required, Validators.minLength(10), Validators.maxLength(10)]],
           department: ['', Validators.required],

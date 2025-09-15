@@ -33,18 +33,31 @@ export class LeaveManagementComponent implements OnInit {
   }
 
   getLeaves() {
+    const localLeaves = this.employeeServcie.getLeavesFromLocalStorage();
 
-    this.employeeServcie.getLeaves().subscribe((res: any) => {
-
-      console.log(res);
-      this.Leaves = res;
+    if (localLeaves.length > 0) {
       if (this.role === 'staff') {
-        this.Leaves = this.Leaves.filter((leave: any) => leave.staff_info.username == JSON.parse(localStorage.getItem('userData') || '{}').username);
+        this.Leaves = localLeaves.filter((leave: any) => leave.staff_info.username == JSON.parse(localStorage.getItem('userData') || '{}').username);
+      } else {
+
+        this.employeeServcie.getLeaves().subscribe((res: any) => {
+
+          this.Leaves = [...res, ...localLeaves].filter((item, index, arr) =>
+            index === arr.findIndex(t => t.Reason === item.Reason)
+          );;
+        })
 
       }
-
-    })
-
+    } else {
+      this.employeeServcie.getLeaves().subscribe((res: any) => {
+        if (this.role === 'staff') {
+          this.Leaves = res.filter((leave: any) => leave.staff_info.username == JSON.parse(localStorage.getItem('userData') || '{}').username);
+        } else {
+          this.Leaves = res;
+        }
+        this.employeeServcie.saveLeavesToLocalStorage(res);
+      });
+    }
   }
 
 
@@ -55,11 +68,23 @@ export class LeaveManagementComponent implements OnInit {
     modalref.closed.subscribe((result) => {
       console.log(result)
       if (result) {
+        const userData = JSON.parse(localStorage.getItem('userData') || '{}');
+        const leaveRequest = {
+          ...result,
+          staff_info: {
+            name: userData.name,
+            username: userData.username,
+            email: userData.email,
+            phone: userData.phone,
+            department: userData.department
+          }
+        };
 
-        this.Leaves = [result, ...this.Leaves];
+        this.Leaves = [leaveRequest, ...this.Leaves];
+        this.employeeServcie.saveLeavesToLocalStorage(this.Leaves);
 
         this.toast.success('Leave request raised successfully', 'Success');
-      
+
       }
     })
 
@@ -73,7 +98,8 @@ export class LeaveManagementComponent implements OnInit {
       leave.status = 'Approved';
     }
 
-    this.toast.info('Leave status updated successfully', 'Success');
+    this.employeeServcie.saveLeavesToLocalStorage(this.Leaves);
+    this.toast.success('Leave status updated successfully', 'Success');
 
   }
 

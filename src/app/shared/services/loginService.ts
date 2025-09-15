@@ -11,7 +11,7 @@ export class LoginService {
     login(data: any) {
 
 
-        if (data.userName === 'admin' && data.password === 'admin') {
+        if (data.username === 'admin' && data.password === 'admin') {
 
             localStorage.setItem('token', 'testing');
             localStorage.setItem('role', 'admin');
@@ -20,8 +20,14 @@ export class LoginService {
 
             return this.employeeservice.getEmployees().pipe(
                 map((res: any[]) => {
-                    let user = res.find(
-                        (emp: any) => emp.username === data.userName && emp.password === data.password
+                    console.log(res)
+                    const registeredUsers = JSON.parse(localStorage.getItem('employeesData') || '[]');
+                    const allUsers = [...res, ...registeredUsers];
+                    console.log(allUsers)
+                    console.log(data)
+                    
+                    let user = allUsers.find(
+                        (emp: any) => emp.username === data.username && emp.password === data.password
                     );
                     console.log(user);
                     if (user) {
@@ -39,16 +45,18 @@ export class LoginService {
                 })
             )
         }
-        // return of(true);
 
     }
 
     register(data: any) {
-
+        let employees = JSON.parse(localStorage.getItem('employeesData') || '[]');
+        employees.push(data);
+        localStorage.setItem('employeesData', JSON.stringify(employees));
+        
         localStorage.setItem('token', 'testing');
+        localStorage.setItem('role', 'staff');
+        localStorage.setItem('userData', JSON.stringify(data));
         return of(true);
-
-
     }
 
 }

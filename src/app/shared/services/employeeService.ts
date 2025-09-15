@@ -28,4 +28,28 @@ export class EmployeeService {
     getLeaves() {
         return this.http.get('assets/storage/Leaves.json');
     }
+
+   
+   
+   
+
+
+    
+    // Keeping this area here for data persistence purpose 
+
+    saveEmployeesToLocalStorage(employees: any[]) {
+        localStorage.setItem('employeesData', JSON.stringify(employees));
+    }
+
+    getEmployeesFromLocalStorage(): any[] {
+        return JSON.parse(localStorage.getItem('employeesData') || '[]');
+    }
+
+    saveLeavesToLocalStorage(leaves: any[]) {
+        localStorage.setItem('leavesData', JSON.stringify(leaves));
+    }
+
+    getLeavesFromLocalStorage(): any[] {
+        return JSON.parse(localStorage.getItem('leavesData') || '[]');
+    }
 }

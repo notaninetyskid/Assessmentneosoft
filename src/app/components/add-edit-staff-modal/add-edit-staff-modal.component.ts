@@ -22,7 +22,8 @@ export class AddEditStaffModalComponent implements OnInit {
       name: ['', Validators.required],
       username: ['', Validators.required],
       email: ['', [Validators.required, Validators.email]],
-      phone: ['', Validators.required],
+      phone: ['', [Validators.required, Validators.minLength(10), Validators.maxLength(10)]],
+      password: ['1234', Validators.required],
       department: ['', Validators.required],
       image: ['']
     });

@@ -33,12 +33,16 @@ export class StaffManagementComponent implements OnInit {
 
 
   getEmployees() {
+    const localEmployees = this.employeeServcie.getEmployeesFromLocalStorage();
 
-    this.employeeServcie.getEmployees().subscribe((res: any) => {
-      console.log(res);
-      this.Employees = res
-    })
-
+    if (localEmployees.length > 0) {
+      this.Employees = localEmployees;
+    } else {
+      this.employeeServcie.getEmployees().subscribe((res: any) => {
+        this.Employees = res;
+        this.employeeServcie.saveEmployeesToLocalStorage(res);
+      });
+    }
   }
 
 
@@ -55,9 +59,9 @@ export class StaffManagementComponent implements OnInit {
 
     modalRef.result.then((result) => {
       if (result === 'confirm') {
-
         this.Employees = this.Employees.filter((emp: any) => emp !== data);
-        this.toast.info('Staff Member Deleted Successfully', 'Success');
+        this.employeeServcie.saveEmployeesToLocalStorage(this.Employees);
+        this.toast.success('Staff Member Deleted Successfully', 'Success');
       }
 
     })
@@ -66,11 +70,20 @@ export class StaffManagementComponent implements OnInit {
 
   addStaff() {
     const modalref = this.ngbModal.open(AddEditStaffModalComponent, { size: 'lg' });
-  
+
     modalref.result.then((result) => {
       if (result) {
-        this.Employees.unshift(result);
-        this.toast.success('Staff Member Added Successfully', 'Success');
+        let index = this.Employees.findIndex((item: any) => result.phone.trim() === item.phone.trim());
+        console.log(this.Employees)
+        console.log(result)
+        console.log(index)
+        if (index > -1) {
+          this.toast.warning('Staff Member Already Exist!!', "Warning!!");
+        } else {
+          this.Employees.unshift(result);
+          this.employeeServcie.saveEmployeesToLocalStorage(this.Employees);
+          this.toast.success('Staff Member Added Successfully', 'Success');
+        }
       }
     });
 
@@ -85,7 +98,7 @@ export class StaffManagementComponent implements OnInit {
         : true;
       return matchesTab && matchesSearch;
     });
-  } 
+  }
 
   get paginatedEmployees() {
     const start = (this.page - 1) * this.pageSize;

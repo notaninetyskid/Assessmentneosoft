@@ -1,8 +1,6 @@
 import { NgModule } from "@angular/core";
 import { CommonModule } from "@angular/common";
-import { BrowserAnimationsModule } from "@angular/platform-browser/animations";
 import { FormsModule, ReactiveFormsModule } from "@angular/forms";
-import { FilterPipe } from "./pipes/filterPipe";
 import { TruncatePipe } from "./pipes/truncate.pipe";
 import { filterPipeLeaves } from "./pipes/filterPipeforleaves";
 import { StaffInfoComponent } from "../components/staff-info/staff-info.component";
@@ -21,7 +19,6 @@ const imports = [
 
 @NgModule({
     declarations: [
-        FilterPipe,
         TruncatePipe,
         StaffInfoComponent,
         filterPipeLeaves,
@@ -38,7 +35,6 @@ const imports = [
     exports: [
 
         ...imports,
-        FilterPipe,
         TruncatePipe,
         filterPipeLeaves
 
